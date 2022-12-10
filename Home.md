@@ -1,1 +1,3 @@
-Welcome to the CercubePlusExtra wiki!
+# 📖 CercubePlus wiki 📖
+
+## [Building](https://github.com/arichorn/CercubePlusExtra/wiki/Building)
